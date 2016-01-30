@@ -1,1 +1,1 @@
-The plotter.js wiki is shared with cl-plotter wiki found here: 
+The plotter.js wiki is shared with cl-plotter wiki found here: http://wiki.github.com/mgs/cl-plotter
